@@ -1,0 +1,14 @@
+# Build / release output
+/dist/
+
+# Local-only tools
+nircmd.exe
+nircmdc.exe
+
+# Compiled AutoHotkey binaries (optional)
+*.exe
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

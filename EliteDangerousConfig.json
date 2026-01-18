@@ -1,0 +1,132 @@
+{
+  "comment": "Elite Dangerous AutoHotkey Configuration",
+  "version": "1.0",
+  
+  "keybindings": {
+    "landing_gear": "insert",
+    "cargo_scoop": "home",
+    "galaxy_map": "ralt+g",
+    "system_map": "ralt+m",
+    "quick_comms": "enter",
+    "recall_dismiss_ship": "lalt+r",
+    "supercruise": "lalt+j",
+    "player_hud_mode_toggle": "lctrl+lalt+i",
+    "fss_enter": "lctrl+ralt+s",
+    "focus_left_panel": "rctrl+e",
+    "focus_comms_panel": "rctrl+c",
+    "focus_radar_panel": "lalt+3",
+    "focus_right_panel": "lalt+i",
+    "cycle_next_panel": "ralt",
+    "cycle_previous_panel": "lalt",
+    "ui_up": "w",
+    "ui_down": "s",
+    "ui_left": "a",
+    "ui_right": "d",
+    "ui_select": "space",
+    "ui_back": "backspace",
+    "set_speed_zero": "backspace",
+    "primary_fire": "lctrl+numpad_1",
+    "secondary_fire": "lctrl+numpad_2",
+    "discovery_scanner": "lctrl+numpad_1"
+  },
+  
+  "auto_docking": {
+    "enabled": true,
+    "sequence": [
+      "rctrl+e",
+      "2",
+      "ralt",
+      "s",
+      "w",
+      "d",
+      "space",
+      "2",
+      "a",
+      "2",
+      "lalt",
+      "rctrl+e",
+      "#0"
+    ]
+  },
+  
+  "auto_honk": {
+    "enabled": true,
+    "fire_group": 3,
+    "fire_key": "primary_fire",
+    "hold_duration": 6000,
+    "delay_after_jump": 1500
+  },
+  
+  "status_gui": {
+    "enabled": true,
+    "x_position": 10,
+    "y_position": 10,
+    "width": 230,    "height": 550,    "transparency": 100,
+    "check_interval": 200
+  },
+  
+  "hotkeys": {
+    "numpad0": "landing_gear",
+    "numpad1": "galaxy_map",
+    "numpad2": "system_map",
+    "numpad3": "cargo_scoop",
+    "numpad4": "quick_comms",
+    "numpad5": "recall_dismiss_ship",
+    "numpad6": "supercruise",
+    "numpad7": "player_hud_mode_toggle",
+    "numpad8": "fss_enter"
+  },
+  
+  "elite_apps": [
+    {
+      "name": "EliteDangerous AHK Script",
+      "type": "script",
+      "path": "EliteDangerous.ahk",
+      "enabled": true
+    },
+    {
+      "name": "ED Market Connector",
+      "type": "process",
+      "process_name": "EDMarketConnector.exe",
+      "paths": [
+        "C:\\Program Files (x86)\\EDMarketConnector\\EDMarketConnector.exe",
+        "C:\\Program Files\\EDMarketConnector\\EDMarketConnector.exe",
+        "%LOCALAPPDATA%\\Programs\\EDMarketConnector\\EDMarketConnector.exe",
+        "%APPDATA%\\EDMarketConnector\\EDMarketConnector.exe"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "SRV Survey",
+      "type": "process",
+      "process_name": "SrvSurvey.exe",
+      "store_id": "35333NosmohtSoftware.142860789C73F_p4c193bsm1z5a!App",
+      "paths": [
+        "C:\\Program Files (x86)\\SRVSurvey\\SRVSurvey.exe",
+        "C:\\Program Files\\SRVSurvey\\SRVSurvey.exe",
+        "%LOCALAPPDATA%\\Programs\\SRVSurvey\\SRVSurvey.exe",
+        "%APPDATA%\\SRVSurvey\\SRVSurvey.exe"
+      ],
+      "enabled": true
+    }
+  ],
+  
+  "audio_devices": {
+    "playback": {
+      "gaming": "Speakers (Realtek High Definition Audio)",
+      "default": "Speakers (Realtek High Definition Audio)"
+    },
+    "recording": {
+      "gaming": "Microphone (Realtek High Definition Audio)",
+      "default": "Microphone (Realtek High Definition Audio)"
+    },
+    "profiles": [
+      {
+        "name": "Elite Dangerous",
+        "playback": "gaming",
+        "recording": "gaming",
+        "enabled": true
+      }
+    ]
+  }
+}
